@@ -1,8 +1,8 @@
 # Ahmed Maaloul
 
-**AI Engineer · AI Systems, Software Architecture & Data Engineering**
+**AI Engineer | AI Systems, Software Architecture & Data Engineering**
 
-[Website](https://ahmedmaaloul.com/) · [LinkedIn](https://www.linkedin.com/in/ahmedmaaloul/) · [Email](mailto:ahmed.maaloul@proton.me)
+[Website](https://ahmedmaaloul.com/) | [LinkedIn](https://www.linkedin.com/in/ahmedmaaloul/) | [Email](mailto:ahmed.maaloul@proton.me)
 
 > I try new things, build them, and keep what holds.
 
@@ -21,9 +21,9 @@ Beyond my professional work, I build independent projects to explore how intelli
 | Project | Focus | Engineering approach |
 | --- | --- | --- |
 | [**Synapse**](https://github.com/ahmedmaaloul/synapse) | GraphRAG & agentic knowledge systems | Neo4j knowledge graphs, graph retrieval, agents guided by procedural graphs, MCP and retrieval evaluation. |
-| [**AutoTwin DE**](https://github.com/ahmedmaaloul/autotwin-de) · [Demo](https://ahmedmaaloul.github.io/autotwin-de/) | Industrial AI & digital twins | Official German infrastructure data, EV simulation grounded in physics, geospatial analytics and streaming. Vehicle telemetry is simulated. |
+| [**AutoTwin DE**](https://github.com/ahmedmaaloul/autotwin-de) | [Demo](https://ahmedmaaloul.github.io/autotwin-de/) | Industrial AI & digital twins | Official German infrastructure data, EV simulation grounded in physics, geospatial analytics and streaming. Vehicle telemetry is simulated. |
 | [**MainFlow**](https://github.com/ahmedmaaloul/mainflow) | Data engineering | Continuous mobility data ingestion, immutable observations, idempotent pipelines, PostGIS, dbt and Airflow. |
-| [**TransportPredictor**](https://github.com/ahmedmaaloul/transportpredictor) · [Dashboard](https://ahmedmaaloul.github.io/transportpredictor/) | Applied ML & aviation intelligence | Open data pipelines, temporal validation, prediction with leakage controls and model explainability. |
+| [**TransportPredictor**](https://github.com/ahmedmaaloul/transportpredictor) | [Dashboard](https://ahmedmaaloul.github.io/transportpredictor/) | Applied ML & aviation intelligence | Open data pipelines, temporal validation, prediction with leakage controls and model explainability. |
 
 ## Engineering lab
 
@@ -37,7 +37,7 @@ Beyond my professional work, I build independent projects to explore how intelli
 
 ## Independent software
 
-* [**Mixpilot**](https://github.com/ahmedmaaloul/Mixpilot) · [Website](https://mixpilot.blitzraum.com/): native macOS audio utility for individual app volume, output routing and audio control during calls.
+* [**Mixpilot**](https://github.com/ahmedmaaloul/Mixpilot) | [Website](https://mixpilot.blitzraum.com/): native macOS audio utility for individual app volume, output routing and audio control during calls.
 * [**ScrollStopp**](https://github.com/ahmedmaaloul/scrollstopp): lightweight browser extension that runs locally for reducing digital distractions.
 * [**GoDock**](https://github.com/ahmedmaaloul/GoDock): terminal interface with keyboard controls for managing local Docker containers.
 
@@ -53,10 +53,10 @@ Beyond my professional work, I build independent projects to explore how intelli
 
 ## Experience
 
-* **Polynom: AI Engineer** · AI applications, software architecture, data platforms and agentic systems.
-* **Heroiks: AI Engineer (functional role)** · Enterprise AI agents, knowledge retrieval and cloud engineering.
-* **Astek: AI Engineer Intern** · Hybrid CV and job matching, LLM evaluation, ontologies and GraphRAG.
-* **Crédit Mutuel AM via ESILV: Data Scientist** · Credit risk data pipelines and predictive modeling with temporal evaluation.
-* **Qovoltis: Mobile Developer** · Flutter application for electric vehicle charging station installers.
+* **Polynom: AI Engineer** | AI applications, software architecture, data platforms and agentic systems.
+* **Heroiks: AI Engineer (functional role)** | Enterprise AI agents, knowledge retrieval and cloud engineering.
+* **Astek: AI Engineer Intern** | Hybrid CV and job matching, LLM evaluation, ontologies and GraphRAG.
+* **Crédit Mutuel AM via ESILV: Data Scientist** | Credit risk data pipelines and predictive modeling with temporal evaluation.
+* **Qovoltis: Mobile Developer** | Flutter application for electric vehicle charging station installers.
 
 Research, technical notes and more about my work: [ahmedmaaloul.com](https://ahmedmaaloul.com/).
