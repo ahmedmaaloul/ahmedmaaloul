@@ -10,7 +10,7 @@
 
 I'm an AI Engineer based in France, with an engineering degree in Data & Artificial Intelligence from ESILV.
 
-My next professional chapter is at [Polynom](https://polynom.io/), starting November 30, 2026, where my role covers AI applications, software architecture, data platforms, agentic systems and engineering for production.
+I'm an AI Engineer at [Polynom](https://polynom.io/), where my role covers AI applications, software architecture, data platforms, agentic systems and engineering for production.
 
 Previously, at Heroiks, I worked on enterprise retrieval pipelines, AI agents, APIs, cloud deployment, observability and cost monitoring.
 
@@ -53,7 +53,7 @@ Beyond my professional work, I build independent projects to explore how intelli
 
 ## Experience
 
-- **Polynom — AI Engineer** · From November 30, 2026
+- **Polynom — AI Engineer** · AI applications, software architecture, data platforms and agentic systems.
 - **Heroiks — AI Engineer (functional role)** · Enterprise AI agents, knowledge retrieval and cloud-native engineering.
 - **Astek — AI Engineer Intern** · Hybrid CV and job matching, LLM evaluation, ontologies and GraphRAG.
 - **Crédit Mutuel AM via ESILV — Data Scientist** · Credit risk data pipelines and predictive modeling with temporal evaluation.
