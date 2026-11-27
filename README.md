@@ -8,22 +8,22 @@
 
 ## About
 
-I'm an AI Engineer based in France, with an engineering degree in Data & Artificial Intelligence from ESILV.
+I hold an engineering degree in Data & Artificial Intelligence from ESILV and am based in France.
 
 I'm an AI Engineer at [Polynom](https://polynom.io/), where my role covers AI applications, software architecture, data platforms, agentic systems and engineering for production.
 
 Previously, at Heroiks, I worked on enterprise retrieval pipelines, AI agents, APIs, cloud deployment, observability and cost monitoring.
 
-Beyond my professional work, I build independent projects to explore how intelligent systems behave under real-world constraints. I care about architecture, reproducibility, reliability, and documenting limitations as carefully as results.
+Beyond my professional work, I build independent projects to explore how intelligent systems behave under practical constraints. I care about architecture, reproducibility, reliability, and documenting limitations as carefully as results.
 
 ## Selected engineering work
 
 | Project | Focus | Engineering approach |
 | --- | --- | --- |
-| [**Synapse**](https://github.com/ahmedmaaloul/synapse) | GraphRAG & agentic knowledge systems | Neo4j knowledge graphs, graph retrieval, procedural graph-guided agents, MCP and retrieval evaluation. |
-| [**AutoTwin DE**](https://github.com/ahmedmaaloul/autotwin-de) · [Demo](https://ahmedmaaloul.github.io/autotwin-de/) | Industrial AI & digital twins | Official German infrastructure data, physics-based EV simulation, geospatial analytics and streaming. Vehicle telemetry is simulated. |
+| [**Synapse**](https://github.com/ahmedmaaloul/synapse) | GraphRAG & agentic knowledge systems | Neo4j knowledge graphs, graph retrieval, agents guided by procedural graphs, MCP and retrieval evaluation. |
+| [**AutoTwin DE**](https://github.com/ahmedmaaloul/autotwin-de) · [Demo](https://ahmedmaaloul.github.io/autotwin-de/) | Industrial AI & digital twins | Official German infrastructure data, EV simulation grounded in physics, geospatial analytics and streaming. Vehicle telemetry is simulated. |
 | [**MainFlow**](https://github.com/ahmedmaaloul/mainflow) | Data engineering | Continuous mobility data ingestion, immutable observations, idempotent pipelines, PostGIS, dbt and Airflow. |
-| [**TransportPredictor**](https://github.com/ahmedmaaloul/transportpredictor) · [Dashboard](https://ahmedmaaloul.github.io/transportpredictor/) | Applied ML & aviation intelligence | Open-data pipelines, temporal validation, leakage-aware prediction and model explainability. |
+| [**TransportPredictor**](https://github.com/ahmedmaaloul/transportpredictor) · [Dashboard](https://ahmedmaaloul.github.io/transportpredictor/) | Applied ML & aviation intelligence | Open data pipelines, temporal validation, prediction with leakage controls and model explainability. |
 
 ## Engineering lab
 
@@ -33,13 +33,13 @@ Beyond my professional work, I build independent projects to explore how intelli
 | [Industrie 4.0](https://github.com/ahmedmaaloul/industrie-4.0-predictive-maintenance-hub) | Industrial telemetry prototype using OPC UA, Kafka, Flink and InfluxDB. |
 | [AIOps Agent](https://github.com/ahmedmaaloul/ai-ops-agent) | Incident enrichment, observability and controlled fault injection with Kubernetes and Prometheus. |
 | [NanoPredict](https://github.com/ahmedmaaloul/nano_predict) | Lightweight C++ inference for a model trained on synthetic circuit power data. |
-| [ElmoreFlow](https://github.com/ahmedmaaloul/elmore_flow) | C++17 circuit timing analysis and linear-time RC-tree traversal. |
+| [ElmoreFlow](https://github.com/ahmedmaaloul/elmore_flow) | C++17 circuit timing analysis and RC tree traversal in linear time. |
 
 ## Independent software
 
-- [**Mixpilot**](https://github.com/ahmedmaaloul/Mixpilot) · [Website](https://mixpilot.blitzraum.com/) — native macOS audio utility for per-application volume, output routing and call-aware audio control.
-- [**ScrollStopp**](https://github.com/ahmedmaaloul/scrollstopp) — lightweight, local-first browser extension for reducing digital distractions.
-- [**GoDock**](https://github.com/ahmedmaaloul/GoDock) — keyboard-driven terminal interface for managing local Docker containers.
+* [**Mixpilot**](https://github.com/ahmedmaaloul/Mixpilot) · [Website](https://mixpilot.blitzraum.com/): native macOS audio utility for individual app volume, output routing and audio control during calls.
+* [**ScrollStopp**](https://github.com/ahmedmaaloul/scrollstopp): lightweight browser extension that runs locally for reducing digital distractions.
+* [**GoDock**](https://github.com/ahmedmaaloul/GoDock): terminal interface with keyboard controls for managing local Docker containers.
 
 ## Engineering toolkit
 
@@ -53,21 +53,10 @@ Beyond my professional work, I build independent projects to explore how intelli
 
 ## Experience
 
-- **Polynom — AI Engineer** · AI applications, software architecture, data platforms and agentic systems.
-- **Heroiks — AI Engineer (functional role)** · Enterprise AI agents, knowledge retrieval and cloud-native engineering.
-- **Astek — AI Engineer Intern** · Hybrid CV and job matching, LLM evaluation, ontologies and GraphRAG.
-- **Crédit Mutuel AM via ESILV — Data Scientist** · Credit risk data pipelines and predictive modeling with temporal evaluation.
-- **Qovoltis — Mobile Developer** · Flutter application for electric vehicle charging station installers.
-
-## Currently exploring
-
-- Agent reliability, evaluation and governance.
-- AI infrastructure and distributed systems.
-- Industrial AI, Physical AI and embodied intelligence.
-- Model engineering and weight-space programming.
-
-I'm also continuing to learn German and deepen my cloud engineering knowledge.
-
----
+* **Polynom: AI Engineer** · AI applications, software architecture, data platforms and agentic systems.
+* **Heroiks: AI Engineer (functional role)** · Enterprise AI agents, knowledge retrieval and cloud engineering.
+* **Astek: AI Engineer Intern** · Hybrid CV and job matching, LLM evaluation, ontologies and GraphRAG.
+* **Crédit Mutuel AM via ESILV: Data Scientist** · Credit risk data pipelines and predictive modeling with temporal evaluation.
+* **Qovoltis: Mobile Developer** · Flutter application for electric vehicle charging station installers.
 
 Research, technical notes and more about my work: [ahmedmaaloul.com](https://ahmedmaaloul.com/).
